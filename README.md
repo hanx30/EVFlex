@@ -2,7 +2,17 @@
 
 **The energy and capacity values of electric vehicles diverge as stationary storage expands**
 
-Zhixin Han, Yi Tan and Debin Fang
+Zhixin Han, Lei Cai, Yi Tan, Bolin Yu and Debin Fang
+
+| Affiliation | Authors |
+|---|---|
+| Research Center for Complexity Science and Management, Wuhan University, Wuhan, 430072, China | Zhixin Han · Yi Tan · Debin Fang |
+| State Key Laboratory of Water Resources Engineering and Management, Wuhan University, Wuhan, 430072, China | Zhixin Han · Debin Fang |
+| School of Management and Engineering, Nanjing University, Nanjing, China | Lei Cai |
+| The Institute for Carbon Neutrality, Wuhan University, Wuhan, 430072, China | Bolin Yu |
+| Research Center for Forging a Strong Sense of Community for the Chinese Nation, South-Central Minzu University, Wuhan, 430074, China | Debin Fang |
+
+**Corresponding author** · Debin Fang (dbfang@whu.edu.cn)
 
 [Download the public replication package](https://github.com/hanx30/EVFlex/releases/latest/download/EVFlex_Public_Replication.zip) · [Release notes](https://github.com/hanx30/EVFlex/releases)
 
@@ -25,4 +35,4 @@ The release omits individual charging records, third-party market and meter seri
 
 SHA-256 of EVFlex_Public_Replication.zip
 
-`5359ac4bd087e6449fc8477a973af9e842dd5b0cb7793ef6b0e4ae7583a7c70a`
+`8a3326b7616ba5358e90f08260978333eaedf2981585fc194d149ca5649d53cc`
